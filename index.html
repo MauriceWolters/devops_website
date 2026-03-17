@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fotografie Portfolio - Overzicht</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow">
+            <div class="container-fluid px-4">
+                <a class="navbar-brand fw-bold" href="#">LENS & LIGHT</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link active" href="#">Galerij</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">Collecties</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">Over mij</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="py-5 text-center bg-white border-bottom">
+            <div class="container">
+                <h1 class="fw-light">Portfolio 2026</h1>
+                <p class="lead text-muted mx-auto" style="max-width: 700px;">
+                    Een verzameling van recente werken, variërend van stedelijke architectuur tot serene natuurlandschappen. Klik op een album om de volledige collectie te bekijken.
+                </p>
+            </div>
+        </section>
+
+        <div class="py-5">
+            <div class="container-fluid px-4">
+                <div id="album-grid" class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 row-cols-xl-5 g-4">
+                    </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        // Normal example data for a realistic look
+        const albums = [
+            { title: "Urban Twilight", desc: "De dynamiek van de stad vlak na zonsondergang.", date: "12 Maart" },
+            { title: "Misty Mountains", desc: "Hoge pieken gehuld in een deken van vroege ochtendmist.", date: "05 Maart" },
+            { title: "Ocean Breeze", desc: "De kracht en rust van de Atlantische kustlijn in beeld.", date: "28 Feb" },
+            { title: "Neon Nights", desc: "Licht en reflectie in het hart van de metropool.", date: "15 Feb" },
+            { title: "Golden Hour", desc: "Portretten geschoten tijdens het laatste warme zonlicht.", date: "10 Feb" },
+            { title: "Forest Floor", desc: "De verborgen details van het ecosysteem in het bos.", date: "02 Feb" },
+            { title: "Industrial Era", desc: "Rauwe architectuur van oude fabriekscomplexen.", date: "20 Jan" },
+            { title: "Arctic Silence", desc: "Minimalistische landschappen van sneeuw en ijs.", date: "12 Jan" },
+            { title: "Street Life", desc: "Ongefilterde momenten uit het dagelijks leven in de stad.", date: "05 Jan" },
+            { title: "Desert Sands", desc: "De oneindige patronen van de Sahara duinen.", date: "01 Jan" }
+        ];
+
+        const grid = document.getElementById('album-grid');
+
+        // Render albums with realistic content
+        albums.forEach((album) => {
+            grid.innerHTML += `
+                <div class="col">
+                    <div class="card shadow-sm border-0 h-100">
+                        <div class="ratio ratio-4x3 bg-dark d-flex align-items-center justify-content-center text-secondary">
+                            <span class="small fw-bold">IMAGE PLACEHOLDER</span>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title h6 fw-bold">${album.title}</h5>
+                            <p class="card-text small text-muted">${album.desc}</p>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <div class="btn-group">
+                                    <button class="btn btn-sm btn-outline-dark">Openen</button>
+                                </div>
+                                <small class="text-uppercase fw-lighter" style="font-size: 0.7rem;">${album.date}</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            `;
+        });
+    </script>
+</body>
+</html>
